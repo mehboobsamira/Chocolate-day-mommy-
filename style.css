@@ -1,0 +1,10 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI,sans-serif}
+body{background:linear-gradient(#3e2723,#1b0000);color:#fff;height:100vh;overflow:hidden;text-align:center}
+.container{padding-top:20px}
+.title{margin-bottom:20px}
+audio{width:90%;margin-bottom:10px}
+.slider{position:relative;width:100%;height:70vh}
+.slide{position:absolute;top:0;left:0;width:100%;height:100%;opacity:0;transition:opacity 1s}
+.slide.active{opacity:1}
+.slide img{width:80%;max-width:300px;border-radius:20px;box-shadow:0 0 20px #000}
+.slide p{margin-top:15px;font-size:16px}
